@@ -1,0 +1,10 @@
+.DS_Store
+gen/
+internal-mir/
+external-mir/
+*.debug.xml
+*.fit
+*.iq
+Archive.zip
+developer_key.der
+developer_key.pem

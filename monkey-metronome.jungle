@@ -1,0 +1,3 @@
+project.manifest = manifest-metronome.xml
+base.sourcePath = source-metronome
+base.resourcePath = resources-metronome
