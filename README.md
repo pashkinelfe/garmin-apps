@@ -18,6 +18,10 @@ colored by HR zone. The current HR and time window (1.5/3/6) are
 shown in the header. Min and max HR values over the window are
 labeled on the plot.
 
+![Time-series 1.5h](screenshots/view0.png)
+![Time-series 3h](screenshots/view1.png)
+![Time-series 6h](screenshots/view2.png)
+
 Views 3-5: HR density estimation for 1.5, 3, and 6 hours.
 Horizontal axis is heart rate in BPM (min to max observed), with
 numeric labels at the top. Vertical axis is relative density,
@@ -27,10 +31,16 @@ occurrences per integer BPM, then interpolating with a cubic
 Hermite spline. A horizontal red line marks the full width at half
 maximum (FWHM); the number above it is the dispersion in BPM.
 
+![Distribution 1.5h](screenshots/view3.png)
+![Distribution 3h](screenshots/view4.png)
+![Distribution 6h](screenshots/view5.png)
+
 **Metronome** -- vibration metronome. Shows BPM, vibrates at the set tempo.
 Top-right button: +1 BPM, bottom-left (Up) button: -1 BPM. Vibration
 starts 2 seconds after the last BPM change. Displays elapsed time and
 battery drain for measurement. Battery consumption is about 10% per hour.
+
+![Metronome](screenshots/metronome.png)
 
 ## Uploading pre-built binaries to the watch (macOS)
 
