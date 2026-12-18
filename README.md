@@ -30,7 +30,7 @@ maximum (FWHM); the number above it is the dispersion in BPM.
 **Metronome** -- vibration metronome. Shows BPM, vibrates at the set tempo.
 Top-right button: +1 BPM, bottom-left (Up) button: -1 BPM. Vibration
 starts 2 seconds after the last BPM change. Displays elapsed time and
-battery drain for measurement.
+battery drain for measurement. Battery consumption is about 10% per hour.
 
 ## Uploading pre-built binaries to the watch (macOS)
 
